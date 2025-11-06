@@ -1,0 +1,1 @@
+/home/dhruva/.config/omarchy/current/theme/neovim.lua
